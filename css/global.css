@@ -168,9 +168,17 @@ header {
 
     text-align: center;
 
+    img.super_mario {
+        width: 70vw;
+        min-width: 1px;
+        max-width: 1096px;
+    }
 
 
 }
+
+
+
 
 footer {
     margin-top: 10px;
