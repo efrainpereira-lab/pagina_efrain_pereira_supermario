@@ -1,6 +1,22 @@
 .hover_header {
-    width: 70px;
-    height: 70px;
+
+    /*width: 70px;
+    height: 70px;*/
+    @media (width <=320px) {
+        width: clamp(20px, 40px, 40px);
+        height: clamp(20px, 40px, 40px);
+    }
+
+    @media (width > 320px) {
+        width: clamp(20px, 50px, 50px);
+        height: clamp(20px, 50px, 50px);
+    }
+
+    @media (width > 560px) {
+        width: clamp(20px, 70px, 70px);
+        height: clamp(20px, 70px, 70px);
+    }
+
     background-size: 100% 100%;
 
     p {

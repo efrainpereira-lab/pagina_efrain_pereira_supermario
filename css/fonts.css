@@ -1,7 +1,7 @@
 .redaction-70-regular {
     font-family: "Redaction 70", sans-serif;
     font-weight: 1000;
-    font-size: 40px;
+
     font-style: normal;
     color: rgb(0, 0, 0);
 
@@ -9,6 +9,26 @@
     box-shadow: rgba(0, 0, 0, 0.479) 8px 7px;
     background-color: rgb(127, 255, 212);
     background: linear-gradient(rgb(210, 243, 232), rgb(127, 255, 212));
-    margin: 5vh 200px 10vh 200px;
 
+
+    @media (width <=319px) {
+        font-size: 20px;
+        margin: 5vh auto;
+    }
+
+    @media (319px < width <=425px) {
+        font-size: 20px;
+        margin: 5vh 30px;
+    }
+
+    @media (425px < width < 768px) {
+        font-size: 30px;
+        margin: 5vh 100px;
+    }
+
+
+    @media (width >=768px) {
+        font-size: 40px;
+        margin: 5vh 200px 10vh 200px;
+    }
 }
