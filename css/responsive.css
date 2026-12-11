@@ -1,0 +1,43 @@
+article.repartoflex {
+
+    section.produccionygrabacion {
+        margin: 150px auto;
+    }
+
+    img.produccionygrabacion {
+        max-width: 80vw;
+        min-width: 120px;
+
+    }
+
+
+
+
+}
+
+article.repartoflex.nivel {
+
+
+
+    @media (width < 595px) {
+
+        flex-direction: column;
+    }
+
+}
+
+article.repartoflex.musica {
+    @media (width < 1024px) {
+        flex-direction: column;
+        overflow: auto;
+
+        iframe {
+            width: 100%;
+
+            @media (width < 528px) {
+                width: 70%;
+
+            }
+        }
+    }
+}
