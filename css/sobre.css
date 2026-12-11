@@ -13,7 +13,11 @@ body {
         h2 {
             padding: 0px 0px;
             margin: 0px 0px 100px;
-            min-width: 500px;
+
+            @media (witdh >=728) {
+                min-width: 500px;
+            }
+
         }
     }
 }

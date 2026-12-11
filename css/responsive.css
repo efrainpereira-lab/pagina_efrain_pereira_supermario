@@ -1,3 +1,17 @@
+article.repartoflex.premios {
+    @media (width < 767px) {
+        max-height: none;
+        flex-direction: column;
+
+        img {
+            width: 50vw;
+        }
+    }
+}
+
+
+
+
 article.repartoflex {
 
     section.produccionygrabacion {
@@ -29,14 +43,26 @@ article.repartoflex.nivel {
 article.repartoflex.musica {
     @media (width < 1024px) {
         flex-direction: column;
-        overflow: auto;
+        overflow-y: scroll;
+        overflow-x: hidden;
+
+        @media (width < 528px) {
+            text-align: center;
+
+            h1.centro.redaction-70-regular {
+
+                margin: 60px auto;
+
+            }
+
+        }
 
         iframe {
             width: 100%;
 
             @media (width < 528px) {
                 width: 70%;
-
+                min-width: 20vw;
             }
         }
     }
